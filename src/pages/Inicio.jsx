@@ -44,7 +44,7 @@ function Inicio() {
           <img
             src={comprasBannerImg}
             alt="Sección Mis compras y pedido"
-            className="seccion-card__img"
+            className="seccion-card__img seccion-card__img--banner"
           />
           <div className="seccion-card__cuerpo">
             <h3 className="seccion-card__titulo">Mis compras</h3>
