@@ -1,16 +1,24 @@
-# React + Vite
+<!-- notas del proyecto tienda la chinita para el examen final de frontend -->
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Tienda La Chinita — Evidencia Final Frontend
 
-Currently, two official plugins are available:
+Proyecto final de Frontend desarrollado por **Carlos Eduardo** (ADSO - **Ficha 3223899**) con **React + Vite**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
 
-## React Compiler
+- React 19 + Vite
+- `react-router-dom` (`HashRouter`, `Outlet`, `NavLink`, `useNavigate`, `useLocation`)
+- `zustand` (estado global de la canasta)
+- `axios` (cliente HTTP para DummyJSON) + `fetch` nativo (para FakeStoreAPI)
+- CSS puro con paleta de colores hexadecimales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Scripts disponibles
 
-## Expanding the ESLint configuration
+- `npm run dev` — Inicia el servidor de desarrollo local.
+- `npm run lint` — Ejecuta ESLint sobre el proyecto.
+- `npm run build` — Genera la compilación de producción en `dist/`.
+- `npm run preview` — Previsualiza localmente el build de producción.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Despliegue en GitHub Pages
+
+El proyecto está configurado con `base: './'` en `vite.config.js`, `HashRouter` en `src/App.jsx` y el flujo automático en `.github/workflows/deploy.yml` para publicar la carpeta `dist/` en GitHub Pages al hacer `git push` a la rama `master` o `main`.
