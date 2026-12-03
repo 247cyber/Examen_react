@@ -1,6 +1,6 @@
 /* pagina de inicio con las tarjetas y botones para ir a la vitrina y a mis compras */
 import { useNavigate } from 'react-router-dom'
-import comprasBannerImg from '../assets/compras-banner.svg'
+import frutaImg from '../assets/fruta.jpg'
 import fruteriaImg from '../assets/fruteria.jpg'
 
 function Inicio() {
@@ -42,9 +42,9 @@ function Inicio() {
 
         <article className="seccion-card">
           <img
-            src={comprasBannerImg}
+            src={frutaImg}
             alt="Sección Mis compras y pedido"
-            className="seccion-card__img seccion-card__img--banner"
+            className="seccion-card__img"
           />
           <div className="seccion-card__cuerpo">
             <h3 className="seccion-card__titulo">Mis compras</h3>
