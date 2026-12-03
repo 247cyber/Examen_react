@@ -262,7 +262,7 @@
   border-color: var(--color-error);
 }
 
-/* Página Inicio (RF-06) */
+/* pagina inicio */
 .inicio {
   display: flex;
   flex-direction: column;
@@ -331,6 +331,12 @@
   background-color: var(--color-superficie-suave);
 }
 
+.seccion-card__img--banner {
+  object-fit: contain;
+  background-color: var(--color-primario);
+  padding: 0.75rem;
+}
+
 .seccion-card__cuerpo {
   padding: 1.35rem;
   display: flex;
@@ -351,7 +357,7 @@
   flex: 1;
 }
 
-/* Cabecera de secciones Vitrina (RF-07) y Mis compras (RF-10) */
+/* cabecera de secciones vitrina y mis compras */
 .seccion-layout {
   display: flex;
   flex-direction: column;
@@ -394,8 +400,7 @@
 .portada__banner-svg {
   width: 100%;
   height: auto;
-  max-height: 240px;
-  object-fit: cover;
+  display: block;
 }
 
 /* Pestañas NavLink */
