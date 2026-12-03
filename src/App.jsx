@@ -1,5 +1,5 @@
-/* componente principal con todas las rutas de la tienda usando hashrouter y outlet */
-import { HashRouter, Route, Routes } from 'react-router-dom'
+/* componente principal con las rutas anidadas y la pagina 404 */
+import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import Layout from './layouts/Layout'
 import Carrito from './pages/Carrito'
@@ -13,25 +13,23 @@ import SectionCompras from './sections/SectionCompras'
 
 function App() {
   return (
-    <HashRouter>
-      <Routes>
-        <Route path="/" element={<Layout />}>
-          <Route index element={<Inicio />} />
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Inicio />} />
 
-          <Route path="catalogo" element={<SectionCatalogo />}>
-            <Route index element={<ProductosFetch />} />
-            <Route path="axios" element={<ProductosAxios />} />
-          </Route>
-
-          <Route path="compras" element={<SectionCompras />}>
-            <Route index element={<Carrito />} />
-            <Route path="resumen" element={<Resumen />} />
-          </Route>
-
-          <Route path="*" element={<NoEncontrado />} />
+        <Route path="catalogo" element={<SectionCatalogo />}>
+          <Route index element={<ProductosFetch />} />
+          <Route path="axios" element={<ProductosAxios />} />
         </Route>
-      </Routes>
-    </HashRouter>
+
+        <Route path="compras" element={<SectionCompras />}>
+          <Route index element={<Carrito />} />
+          <Route path="resumen" element={<Resumen />} />
+        </Route>
+
+        <Route path="*" element={<NoEncontrado />} />
+      </Route>
+    </Routes>
   )
 }
 
