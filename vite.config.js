@@ -1,7 +1,9 @@
+/* configuracion de vite con react y ruta base relativa para github pages */
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: './',
   plugins: [react()],
 })
